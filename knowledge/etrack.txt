@@ -1,0 +1,15 @@
+E-Track Module:
+The E-Track module allows teachers to track their daily attendance and leave details.
+
+Accessibility:
+- Available for both class teachers and non-class teachers.
+
+Features:
+- Calendar view showing daily attendance status.
+- Different colors indicate different attendance statuses.
+- Clicking on a date shows detailed attendance information.
+- Filter option to view previous months.
+- Holiday and leave details are accessible.
+- App bar cards display total present days and absent days.
+
+The E-Track module focuses on transparency and easy tracking of attendance history.

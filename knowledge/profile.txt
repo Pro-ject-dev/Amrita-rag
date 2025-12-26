@@ -1,0 +1,22 @@
+Profile Page:
+The Profile page is read-only and serves as an identity hub for teachers.
+
+Profile Header:
+- Circular avatar with teacher’s initial.
+- Teacher name.
+- Designation.
+- Account status (Active/Inactive).
+- Action icon for logout.
+
+Profile Information:
+- Employee ID
+- Official Email ID
+- Gender
+- Date of Birth
+- Date of Joining
+- School Name
+- Employment Type
+
+If any information is unavailable, it is marked as "Not Found".
+
+The profile page allows teachers to quickly verify their personal and professional details.

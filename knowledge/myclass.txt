@@ -1,0 +1,14 @@
+My Class Module:
+The My Class module is accessible ONLY to class teachers.
+
+Features:
+- Displays assigned student list.
+- Shows student name with attendance status indicators using color markers.
+- Includes a "Take Attendance" button.
+
+Take Attendance:
+- Navigates to attendance module.
+- Supports individual and bulk attendance modes.
+- Includes a search option for students.
+
+Non-class teachers cannot view or access the My Class module.

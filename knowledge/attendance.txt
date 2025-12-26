@@ -1,0 +1,18 @@
+Attendance Module:
+The attendance module is available ONLY for class teachers.
+
+Rules:
+- Attendance can be marked only for the current day and the previous day.
+- Attendance cannot be marked for future dates.
+- Once attendance is submitted, it cannot be edited.
+
+Attendance Modes:
+1. Individual Mode:
+   - Traditional method of marking attendance student by student.
+2. Bulk Mode:
+   - Mark students as present or absent using majority selection.
+   - Select-all option is available.
+
+Additional Features:
+- Search option available in student list.
+- Attendance applies only to assigned class students.

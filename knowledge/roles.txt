@@ -1,0 +1,15 @@
+User Roles:
+There are two types of users in the app:
+
+1. Class Teacher:
+- Has access to Home, My Class, E-Track, and Profile.
+- Can view assigned students.
+- Can take attendance for their class.
+- Can view student information.
+
+2. Non-Class Teacher:
+- Has access only to Home, E-Track, and Profile.
+- Cannot access My Class or Student Information.
+- Can only view their own punch details and e-track data.
+
+The role is determined automatically from the Microsoft email ID after authentication.

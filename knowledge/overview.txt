@@ -1,0 +1,8 @@
+Teacher App Overview:
+This application is designed for teachers to track attendance, view e-track data, and manage class-related information.
+
+The app integrates Microsoft Authentication. After successful login, an API determines the actual role of the teacher.
+
+Based on the role (Class Teacher or Non-Class Teacher), features and navigation options are enabled or restricted.
+
+The app ensures data accuracy by enforcing strict rules on attendance marking, role-based access, and read-only profile information.

@@ -1,0 +1,15 @@
+Navigation Structure:
+The bottom navigation bar varies based on the teacher's role.
+
+Class Teacher Navigation:
+- Home
+- My Class
+- E-Track
+- Profile
+
+Non-Class Teacher Navigation:
+- Home
+- E-Track
+- Profile
+
+Navigation options are dynamically controlled based on the role returned from the authentication API.
